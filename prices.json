@@ -1,0 +1,1469 @@
+{
+  "version": 1,
+  "updated": "2026-08-05",
+  "services": [
+    {
+      "name": "Netflix",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#E50914",
+      "tiers": [
+        {
+          "name": "Standard with Ads",
+          "price": "6.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Standard",
+          "price": "15.49",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium",
+          "price": "22.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Amazon Prime Video",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#00A8E1",
+      "tiers": [
+        {
+          "name": "Prime Video Only",
+          "price": "8.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Amazon Prime",
+      "category": "Shopping",
+      "icon": "🛒",
+      "color": "#FF9900",
+      "tiers": [
+        {
+          "name": "Monthly",
+          "price": "14.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Annual",
+          "price": "139.00",
+          "period": "yearly"
+        },
+        {
+          "name": "Student Monthly",
+          "price": "7.49",
+          "period": "monthly"
+        },
+        {
+          "name": "Student Annual",
+          "price": "69.00",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Disney+",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#113CCF",
+      "tiers": [
+        {
+          "name": "Basic with Ads",
+          "price": "7.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Standard",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Standard Annual",
+          "price": "99.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Premium",
+          "price": "15.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium Annual",
+          "price": "159.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Bundle (Disney+, Hulu, ESPN+)",
+          "price": "16.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Hulu",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#1CE783",
+      "tiers": [
+        {
+          "name": "With Ads",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "No Ads",
+          "price": "18.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Hulu + Live TV",
+          "price": "82.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Hulu + Live TV (No Ads)",
+          "price": "95.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Max",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#B821FF",
+      "tiers": [
+        {
+          "name": "With Ads",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "With Ads Annual",
+          "price": "99.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Ad-Free",
+          "price": "16.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Ad-Free Annual",
+          "price": "169.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Ultimate Ad-Free",
+          "price": "20.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Ultimate Annual",
+          "price": "209.99",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Paramount+",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#0064FF",
+      "tiers": [
+        {
+          "name": "Essential (with Ads)",
+          "price": "7.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Essential Annual",
+          "price": "59.99",
+          "period": "yearly"
+        },
+        {
+          "name": "With Showtime",
+          "price": "12.99",
+          "period": "monthly"
+        },
+        {
+          "name": "With Showtime Annual",
+          "price": "119.99",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Apple TV+",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#000000",
+      "tiers": [
+        {
+          "name": "Monthly",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Yearly",
+          "price": "99.00",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Peacock",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#000000",
+      "tiers": [
+        {
+          "name": "Free (with Ads)",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium (with Ads)",
+          "price": "7.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium Annual",
+          "price": "79.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Premium Plus (No Ads)",
+          "price": "13.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium Plus Annual",
+          "price": "139.99",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Crunchyroll",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#F47521",
+      "tiers": [
+        {
+          "name": "Free (with Ads)",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Fan",
+          "price": "7.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Fan Annual",
+          "price": "79.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Mega Fan",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Mega Fan Annual",
+          "price": "99.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Ultimate Fan",
+          "price": "14.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Ultimate Fan Annual",
+          "price": "149.99",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "DAZN",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#F8F8F5",
+      "tiers": [
+        {
+          "name": "Monthly",
+          "price": "19.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Annual",
+          "price": "149.99",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Rakuten Viki",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#1A1A1A",
+      "tiers": [
+        {
+          "name": "Free (with Ads)",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Viki Pass Standard",
+          "price": "5.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Viki Pass Plus",
+          "price": "9.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Tencent Video",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#FF6600",
+      "tiers": [
+        {
+          "name": "VIP",
+          "price": "4.15",
+          "period": "monthly"
+        },
+        {
+          "name": "Super VIP",
+          "price": "8.30",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "iQIYI",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#00BE06",
+      "tiers": [
+        {
+          "name": "VIP",
+          "price": "3.50",
+          "period": "monthly"
+        },
+        {
+          "name": "Star VIP",
+          "price": "7.00",
+          "period": "monthly"
+        },
+        {
+          "name": "International",
+          "price": "4.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "YouTube Premium",
+      "category": "Entertainment",
+      "icon": "🎬",
+      "color": "#FF0000",
+      "tiers": [
+        {
+          "name": "Individual",
+          "price": "13.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Family",
+          "price": "22.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Student",
+          "price": "7.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Spotify",
+      "category": "Music & Audio",
+      "icon": "🎵",
+      "color": "#1DB954",
+      "tiers": [
+        {
+          "name": "Free (with Ads)",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Individual",
+          "price": "11.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Duo",
+          "price": "16.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Family (6 accounts)",
+          "price": "19.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Student",
+          "price": "5.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Apple Music",
+      "category": "Music & Audio",
+      "icon": "🎵",
+      "color": "#FA243C",
+      "tiers": [
+        {
+          "name": "Voice",
+          "price": "4.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Student",
+          "price": "5.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Individual",
+          "price": "10.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Family (6 people)",
+          "price": "16.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Amazon Music",
+      "category": "Music & Audio",
+      "icon": "🎵",
+      "color": "#00A8E1",
+      "tiers": [
+        {
+          "name": "Free (with Prime, limited)",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Unlimited Individual",
+          "price": "10.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Unlimited (Prime members)",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Unlimited Family",
+          "price": "17.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Unlimited Single Device",
+          "price": "4.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "YouTube Music",
+      "category": "Music & Audio",
+      "icon": "🎵",
+      "color": "#FF0000",
+      "tiers": [
+        {
+          "name": "Free",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium",
+          "price": "13.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Family",
+          "price": "22.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Student",
+          "price": "7.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Tidal",
+      "category": "Music & Audio",
+      "icon": "🎵",
+      "color": "#000000",
+      "tiers": [
+        {
+          "name": "Free",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "HiFi",
+          "price": "10.99",
+          "period": "monthly"
+        },
+        {
+          "name": "HiFi Plus",
+          "price": "19.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Family HiFi",
+          "price": "16.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Family HiFi Plus",
+          "price": "29.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Student",
+          "price": "4.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Deezer",
+      "category": "Music & Audio",
+      "icon": "🎵",
+      "color": "#FEAA2D",
+      "tiers": [
+        {
+          "name": "Free",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium",
+          "price": "11.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Family",
+          "price": "17.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Student",
+          "price": "5.99",
+          "period": "monthly"
+        },
+        {
+          "name": "HiFi",
+          "price": "14.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Audible",
+      "category": "Music & Audio",
+      "icon": "🎵",
+      "color": "#F8991C",
+      "tiers": [
+        {
+          "name": "Plus (Unlimited listening)",
+          "price": "7.95",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium Plus (1 credit)",
+          "price": "14.95",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium Plus (2 credits)",
+          "price": "22.95",
+          "period": "monthly"
+        },
+        {
+          "name": "Annual (12 credits)",
+          "price": "149.50",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Xbox Game Pass",
+      "category": "Gaming",
+      "icon": "🎮",
+      "color": "#107C10",
+      "tiers": [
+        {
+          "name": "Core",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Core Annual",
+          "price": "74.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Standard",
+          "price": "14.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Ultimate",
+          "price": "19.99",
+          "period": "monthly"
+        },
+        {
+          "name": "PC Game Pass",
+          "price": "11.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation Plus",
+      "category": "Gaming",
+      "icon": "🎮",
+      "color": "#003791",
+      "tiers": [
+        {
+          "name": "Essential",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Essential Annual",
+          "price": "79.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Extra",
+          "price": "14.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Extra Annual",
+          "price": "134.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Premium",
+          "price": "17.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium Annual",
+          "price": "159.99",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch Online",
+      "category": "Gaming",
+      "icon": "🎮",
+      "color": "#E60012",
+      "tiers": [
+        {
+          "name": "Individual Monthly",
+          "price": "3.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Individual Annual",
+          "price": "19.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Family Annual (8 accounts)",
+          "price": "34.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Individual + Expansion",
+          "price": "49.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Family + Expansion",
+          "price": "79.99",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "EA Play",
+      "category": "Gaming",
+      "icon": "🎮",
+      "color": "#000000",
+      "tiers": [
+        {
+          "name": "EA Play",
+          "price": "5.99",
+          "period": "monthly"
+        },
+        {
+          "name": "EA Play Annual",
+          "price": "39.99",
+          "period": "yearly"
+        },
+        {
+          "name": "EA Play Pro (PC)",
+          "price": "16.99",
+          "period": "monthly"
+        },
+        {
+          "name": "EA Play Pro Annual",
+          "price": "119.99",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft 365",
+      "category": "Productivity",
+      "icon": "📊",
+      "color": "#D83B01",
+      "tiers": [
+        {
+          "name": "Personal",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Personal Annual",
+          "price": "99.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Family (6 people)",
+          "price": "12.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Family Annual",
+          "price": "129.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Business Basic",
+          "price": "6.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Business Standard",
+          "price": "12.50",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Adobe Creative Cloud",
+      "category": "Productivity",
+      "icon": "📊",
+      "color": "#FF0000",
+      "tiers": [
+        {
+          "name": "Photography (Photoshop + Lightroom)",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Single App",
+          "price": "22.99",
+          "period": "monthly"
+        },
+        {
+          "name": "All Apps",
+          "price": "59.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Student All Apps",
+          "price": "19.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Canva Pro",
+      "category": "Productivity",
+      "icon": "📊",
+      "color": "#00C4CC",
+      "tiers": [
+        {
+          "name": "Free",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Pro",
+          "price": "14.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Pro Annual",
+          "price": "119.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Teams (5 people)",
+          "price": "29.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Notion",
+      "category": "Productivity",
+      "icon": "📊",
+      "color": "#000000",
+      "tiers": [
+        {
+          "name": "Free",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Plus",
+          "price": "10.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Plus Annual",
+          "price": "96.00",
+          "period": "yearly"
+        },
+        {
+          "name": "Business",
+          "price": "18.00",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Figma",
+      "category": "Productivity",
+      "icon": "📊",
+      "color": "#F24E1E",
+      "tiers": [
+        {
+          "name": "Starter (Free)",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Professional",
+          "price": "15.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Professional Annual",
+          "price": "144.00",
+          "period": "yearly"
+        },
+        {
+          "name": "Organization",
+          "price": "45.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Enterprise",
+          "price": "75.00",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Grammarly",
+      "category": "Productivity",
+      "icon": "📊",
+      "color": "#15C39A",
+      "tiers": [
+        {
+          "name": "Free",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium Monthly",
+          "price": "30.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium Annual",
+          "price": "12.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Business",
+          "price": "15.00",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "ChatGPT Plus",
+      "category": "Productivity",
+      "icon": "📊",
+      "color": "#10A37F",
+      "tiers": [
+        {
+          "name": "Free",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Plus",
+          "price": "20.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Pro",
+          "price": "200.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Team",
+          "price": "25.00",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "LinkedIn Premium",
+      "category": "Productivity",
+      "icon": "📊",
+      "color": "#0A66C2",
+      "tiers": [
+        {
+          "name": "Career",
+          "price": "29.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Business",
+          "price": "59.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Sales Navigator Core",
+          "price": "99.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Recruiter Lite",
+          "price": "170.00",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "WordPress.com",
+      "category": "Productivity",
+      "icon": "📊",
+      "color": "#21759B",
+      "tiers": [
+        {
+          "name": "Free",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Personal",
+          "price": "4.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium",
+          "price": "8.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Business",
+          "price": "25.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Commerce",
+          "price": "45.00",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Webflow",
+      "category": "Productivity",
+      "icon": "📊",
+      "color": "#4353FF",
+      "tiers": [
+        {
+          "name": "Starter (Free)",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Basic",
+          "price": "14.00",
+          "period": "monthly"
+        },
+        {
+          "name": "CMS",
+          "price": "23.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Business",
+          "price": "39.00",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Framer",
+      "category": "Productivity",
+      "icon": "📊",
+      "color": "#0055FF",
+      "tiers": [
+        {
+          "name": "Free",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Mini",
+          "price": "5.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Basic",
+          "price": "15.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Pro",
+          "price": "30.00",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Dropbox",
+      "category": "Cloud Storage",
+      "icon": "☁️",
+      "color": "#0061FF",
+      "tiers": [
+        {
+          "name": "Basic (2GB Free)",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Plus (2TB)",
+          "price": "11.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Plus Annual",
+          "price": "119.99",
+          "period": "yearly"
+        },
+        {
+          "name": "Professional (3TB)",
+          "price": "19.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Professional Annual",
+          "price": "199.00",
+          "period": "yearly"
+        },
+        {
+          "name": "Family (2TB shared)",
+          "price": "19.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Google One",
+      "category": "Cloud Storage",
+      "icon": "☁️",
+      "color": "#4285F4",
+      "tiers": [
+        {
+          "name": "100GB",
+          "price": "1.99",
+          "period": "monthly"
+        },
+        {
+          "name": "100GB Annual",
+          "price": "19.99",
+          "period": "yearly"
+        },
+        {
+          "name": "200GB",
+          "price": "2.99",
+          "period": "monthly"
+        },
+        {
+          "name": "200GB Annual",
+          "price": "29.99",
+          "period": "yearly"
+        },
+        {
+          "name": "2TB",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "2TB Annual",
+          "price": "99.99",
+          "period": "yearly"
+        },
+        {
+          "name": "AI Premium (2TB + Gemini)",
+          "price": "19.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "iCloud+",
+      "category": "Cloud Storage",
+      "icon": "☁️",
+      "color": "#007AFF",
+      "tiers": [
+        {
+          "name": "5GB (Free)",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "50GB",
+          "price": "0.99",
+          "period": "monthly"
+        },
+        {
+          "name": "200GB",
+          "price": "2.99",
+          "period": "monthly"
+        },
+        {
+          "name": "2TB",
+          "price": "10.99",
+          "period": "monthly"
+        },
+        {
+          "name": "6TB",
+          "price": "32.99",
+          "period": "monthly"
+        },
+        {
+          "name": "12TB",
+          "price": "64.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Peloton",
+      "category": "Fitness & Health",
+      "icon": "💪",
+      "color": "#000000",
+      "tiers": [
+        {
+          "name": "App One (limited)",
+          "price": "12.99",
+          "period": "monthly"
+        },
+        {
+          "name": "App+ (full access)",
+          "price": "24.00",
+          "period": "monthly"
+        },
+        {
+          "name": "All-Access (equipment owners)",
+          "price": "44.00",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Strava",
+      "category": "Fitness & Health",
+      "icon": "💪",
+      "color": "#FC4C02",
+      "tiers": [
+        {
+          "name": "Free",
+          "price": "0.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Subscription",
+          "price": "11.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Subscription Annual",
+          "price": "79.99",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "NordVPN",
+      "category": "Utilities",
+      "icon": "⚡",
+      "color": "#4687FF",
+      "tiers": [
+        {
+          "name": "Basic (1 year)",
+          "price": "4.59",
+          "period": "monthly"
+        },
+        {
+          "name": "Basic (2 years)",
+          "price": "3.09",
+          "period": "monthly"
+        },
+        {
+          "name": "Plus (1 year)",
+          "price": "5.49",
+          "period": "monthly"
+        },
+        {
+          "name": "Plus (2 years)",
+          "price": "3.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Ultimate (1 year)",
+          "price": "7.49",
+          "period": "monthly"
+        },
+        {
+          "name": "Ultimate (2 years)",
+          "price": "5.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "ExpressVPN",
+      "category": "Utilities",
+      "icon": "⚡",
+      "color": "#DA3940",
+      "tiers": [
+        {
+          "name": "Monthly",
+          "price": "12.95",
+          "period": "monthly"
+        },
+        {
+          "name": "6 Months",
+          "price": "9.99",
+          "period": "monthly"
+        },
+        {
+          "name": "12 Months",
+          "price": "8.32",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "HelloFresh",
+      "category": "Food & Delivery",
+      "icon": "🍕",
+      "color": "#99CC00",
+      "tiers": [
+        {
+          "name": "2 people, 3 recipes",
+          "price": "59.94",
+          "period": "weekly"
+        },
+        {
+          "name": "2 people, 4 recipes",
+          "price": "78.32",
+          "period": "weekly"
+        },
+        {
+          "name": "4 people, 3 recipes",
+          "price": "107.88",
+          "period": "weekly"
+        },
+        {
+          "name": "4 people, 4 recipes",
+          "price": "135.84",
+          "period": "weekly"
+        }
+      ]
+    },
+    {
+      "name": "Blue Apron",
+      "category": "Food & Delivery",
+      "icon": "🍕",
+      "color": "#0066CC",
+      "tiers": [
+        {
+          "name": "2 servings, 2 recipes",
+          "price": "47.96",
+          "period": "weekly"
+        },
+        {
+          "name": "2 servings, 3 recipes",
+          "price": "59.94",
+          "period": "weekly"
+        },
+        {
+          "name": "4 servings, 2 recipes",
+          "price": "79.92",
+          "period": "weekly"
+        },
+        {
+          "name": "4 servings, 3 recipes",
+          "price": "95.76",
+          "period": "weekly"
+        }
+      ]
+    },
+    {
+      "name": "The New York Times",
+      "category": "News & Reading",
+      "icon": "📰",
+      "color": "#000000",
+      "tiers": [
+        {
+          "name": "Basic Digital (first year)",
+          "price": "4.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Basic Digital (after)",
+          "price": "17.00",
+          "period": "monthly"
+        },
+        {
+          "name": "All Access (first year)",
+          "price": "6.25",
+          "period": "monthly"
+        },
+        {
+          "name": "All Access (after)",
+          "price": "25.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Games Only",
+          "price": "5.00",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "The Wall Street Journal",
+      "category": "News & Reading",
+      "icon": "📰",
+      "color": "#000000",
+      "tiers": [
+        {
+          "name": "Digital (first 2 months)",
+          "price": "4.00",
+          "period": "monthly"
+        },
+        {
+          "name": "Digital (after)",
+          "price": "44.99",
+          "period": "monthly"
+        },
+        {
+          "name": "Print + Digital",
+          "price": "56.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Kindle Unlimited",
+      "category": "News & Reading",
+      "icon": "📰",
+      "color": "#FF9900",
+      "tiers": [
+        {
+          "name": "Monthly",
+          "price": "11.99",
+          "period": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Costco Membership",
+      "category": "Shopping",
+      "icon": "🛒",
+      "color": "#E31837",
+      "tiers": [
+        {
+          "name": "Gold Star",
+          "price": "65.00",
+          "period": "yearly"
+        },
+        {
+          "name": "Executive",
+          "price": "130.00",
+          "period": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Walmart+",
+      "category": "Shopping",
+      "icon": "🛒",
+      "color": "#0071CE",
+      "tiers": [
+        {
+          "name": "Monthly",
+          "price": "12.95",
+          "period": "monthly"
+        },
+        {
+          "name": "Annual",
+          "price": "98.00",
+          "period": "yearly"
+        }
+      ]
+    }
+  ]
+}
