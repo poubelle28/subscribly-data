@@ -1,0 +1,210 @@
+{
+  "currency": "USD",
+  "region": "US",
+  "services": {
+    "Netflix": {
+      "domain": "netflix.com",
+      "pricingUrl": "https://help.netflix.com/en/node/24926"
+    },
+    "Amazon Prime Video": {
+      "domain": "primevideo.com",
+      "pricingUrl": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U"
+    },
+    "Amazon Prime": {
+      "domain": "amazon.com",
+      "pricingUrl": "https://www.amazon.com/amazonprime"
+    },
+    "Disney+": {
+      "domain": "disneyplus.com",
+      "pricingUrl": "https://help.disneyplus.com/article/disneyplus-price"
+    },
+    "Hulu": {
+      "domain": "hulu.com",
+      "pricingUrl": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost"
+    },
+    "Max": {
+      "domain": "max.com",
+      "pricingUrl": "https://help.max.com/us/Answer/Detail/000002547"
+    },
+    "Paramount+": {
+      "domain": "paramountplus.com",
+      "pricingUrl": "https://help.paramountplus.com/s/article/PD-What-plans-are-available-for-Paramount-and-how-much-do-they-cost"
+    },
+    "Apple TV+": {
+      "domain": "tv.apple.com",
+      "pricingUrl": "https://www.apple.com/apple-tv-plus/"
+    },
+    "Peacock": {
+      "domain": "peacocktv.com",
+      "pricingUrl": "https://www.peacocktv.com/plans/all-monthly"
+    },
+    "Crunchyroll": {
+      "domain": "crunchyroll.com",
+      "pricingUrl": "https://www.crunchyroll.com/premium"
+    },
+    "DAZN": {
+      "domain": "dazn.com",
+      "pricingUrl": "https://www.dazn.com/en-US/welcome"
+    },
+    "Rakuten Viki": {
+      "domain": "viki.com",
+      "pricingUrl": "https://www.viki.com/pass"
+    },
+    "Tencent Video": {
+      "domain": "wetv.vip",
+      "pricingUrl": "https://wetv.vip/"
+    },
+    "iQIYI": {
+      "domain": "iq.com",
+      "pricingUrl": "https://www.iq.com/vip/order"
+    },
+    "YouTube Premium": {
+      "domain": "youtube.com",
+      "pricingUrl": "https://www.youtube.com/premium"
+    },
+    "Spotify": {
+      "domain": "spotify.com",
+      "pricingUrl": "https://www.spotify.com/us/premium/"
+    },
+    "Apple Music": {
+      "domain": "music.apple.com",
+      "pricingUrl": "https://www.apple.com/apple-music/"
+    },
+    "Amazon Music": {
+      "domain": "music.amazon.com",
+      "pricingUrl": "https://www.amazon.com/music/unlimited"
+    },
+    "YouTube Music": {
+      "domain": "music.youtube.com",
+      "pricingUrl": "https://music.youtube.com/music_premium"
+    },
+    "Tidal": {
+      "domain": "tidal.com",
+      "pricingUrl": "https://tidal.com/pricing"
+    },
+    "Deezer": {
+      "domain": "deezer.com",
+      "pricingUrl": "https://www.deezer.com/us/offers"
+    },
+    "Audible": {
+      "domain": "audible.com",
+      "pricingUrl": "https://www.audible.com/ep/memberbenefits"
+    },
+    "Xbox Game Pass": {
+      "domain": "xbox.com",
+      "pricingUrl": "https://www.xbox.com/en-US/xbox-game-pass"
+    },
+    "PlayStation Plus": {
+      "domain": "playstation.com",
+      "pricingUrl": "https://www.playstation.com/en-us/ps-plus/"
+    },
+    "Nintendo Switch Online": {
+      "domain": "nintendo.com",
+      "pricingUrl": "https://www.nintendo.com/us/switch/online/"
+    },
+    "EA Play": {
+      "domain": "ea.com",
+      "pricingUrl": "https://www.ea.com/ea-play"
+    },
+    "Microsoft 365": {
+      "domain": "microsoft.com",
+      "pricingUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    "Adobe Creative Cloud": {
+      "domain": "adobe.com",
+      "pricingUrl": "https://www.adobe.com/creativecloud/plans.html"
+    },
+    "Canva Pro": {
+      "domain": "canva.com",
+      "pricingUrl": "https://www.canva.com/pricing/"
+    },
+    "Notion": {
+      "domain": "notion.so",
+      "pricingUrl": "https://www.notion.com/pricing"
+    },
+    "Figma": {
+      "domain": "figma.com",
+      "pricingUrl": "https://www.figma.com/pricing/"
+    },
+    "Grammarly": {
+      "domain": "grammarly.com",
+      "pricingUrl": "https://www.grammarly.com/plans"
+    },
+    "ChatGPT Plus": {
+      "domain": "chatgpt.com",
+      "pricingUrl": "https://openai.com/chatgpt/pricing/"
+    },
+    "LinkedIn Premium": {
+      "domain": "linkedin.com",
+      "pricingUrl": "https://premium.linkedin.com/"
+    },
+    "WordPress.com": {
+      "domain": "wordpress.com",
+      "pricingUrl": "https://wordpress.com/pricing/"
+    },
+    "Webflow": {
+      "domain": "webflow.com",
+      "pricingUrl": "https://webflow.com/pricing"
+    },
+    "Framer": {
+      "domain": "framer.com",
+      "pricingUrl": "https://www.framer.com/pricing/"
+    },
+    "Dropbox": {
+      "domain": "dropbox.com",
+      "pricingUrl": "https://www.dropbox.com/plans"
+    },
+    "Google One": {
+      "domain": "one.google.com",
+      "pricingUrl": "https://one.google.com/about/plans"
+    },
+    "iCloud+": {
+      "domain": "icloud.com",
+      "pricingUrl": "https://support.apple.com/en-us/108047"
+    },
+    "Peloton": {
+      "domain": "onepeloton.com",
+      "pricingUrl": "https://www.onepeloton.com/membership"
+    },
+    "Strava": {
+      "domain": "strava.com",
+      "pricingUrl": "https://www.strava.com/subscribe"
+    },
+    "NordVPN": {
+      "domain": "nordvpn.com",
+      "pricingUrl": "https://nordvpn.com/pricing/"
+    },
+    "ExpressVPN": {
+      "domain": "expressvpn.com",
+      "pricingUrl": "https://www.expressvpn.com/order"
+    },
+    "HelloFresh": {
+      "domain": "hellofresh.com",
+      "pricingUrl": "https://www.hellofresh.com/plans"
+    },
+    "Blue Apron": {
+      "domain": "blueapron.com",
+      "pricingUrl": "https://www.blueapron.com/pricing"
+    },
+    "The New York Times": {
+      "domain": "nytimes.com",
+      "pricingUrl": "https://www.nytimes.com/subscription"
+    },
+    "The Wall Street Journal": {
+      "domain": "wsj.com",
+      "pricingUrl": "https://store.wsj.com/"
+    },
+    "Kindle Unlimited": {
+      "domain": "amazon.com",
+      "pricingUrl": "https://www.amazon.com/kindle-dbs/hz/subscribe/ku"
+    },
+    "Costco Membership": {
+      "domain": "costco.com",
+      "pricingUrl": "https://www.costco.com/join-costco.html"
+    },
+    "Walmart+": {
+      "domain": "walmart.com",
+      "pricingUrl": "https://www.walmart.com/plus"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+name: Weekly Price Watcher Bot
+
+on:
+  schedule:
+    # Runs every Monday at 08:00 UTC (09:00 / 10:00 Paris)
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+    inputs:
+      service:
+        description: "Check a single service (optional, e.g. Netflix). Leave blank for all."
+        required: false
+        type: string
+      dry_run:
+        description: "Dry run (generate report only, do not open PR/Issue)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  check-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run price watcher
+        id: watcher
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+        run: |
+          ARGS="--report report.md"
+          if [ -n "${{ inputs.service }}" ]; then
+            ARGS="$ARGS --service \"${{ inputs.service }}\""
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          eval node scripts/check-prices.mjs $ARGS
+
+      - name: Attach report to workflow summary
+        if: always() && hashFiles('report.md') != ''
+        run: cat report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Validate updated catalog
+        if: steps.watcher.outputs.changes_count != '0' && inputs.dry_run != true
+        run: node scripts/validate-catalog.mjs --base HEAD
+
+      - name: Open or update Pull Request with price changes
+        if: steps.watcher.outputs.changes_count != '0' && inputs.dry_run != true
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "chore(prices): update subscription prices"
+          branch: bot/price-updates
+          delete-branch: true
+          title: "🤖 Mise à jour des prix détectée (${{ steps.watcher.outputs.changes_count }} changement(s))"
+          body-path: report.md
+          labels: |
+            price-update
+            automated
+
+      - name: Open weekly price-watch Issue (RSS alerts or manual checks)
+        if: |
+          inputs.dry_run != true &&
+          steps.watcher.outputs.changes_count == '0' &&
+          (steps.watcher.outputs.news_count != '0' || steps.watcher.outputs.manual_count != '0')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TODAY=$(date -u +%Y-%m-%d)
+          TITLE="📰 Veille tarifaire Subscribly ($TODAY)"
+          gh label create "price-watch" --color "4F6DF5" --description "Automated price watch report" --force || true
+          EXISTING=$(gh issue list --label "price-watch" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue edit "$EXISTING" --title "$TITLE" --body-file report.md
+            echo "Updated existing open price-watch issue #$EXISTING"
+          else
+            gh issue create --title "$TITLE" --label "price-watch" --body-file report.md
+          fi

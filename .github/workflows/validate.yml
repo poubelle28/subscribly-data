@@ -1,0 +1,36 @@
+name: Validate Price Catalog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "prices.json"
+      - "sources.json"
+      - "scripts/validate-catalog.mjs"
+  pull_request:
+    paths:
+      - "prices.json"
+      - "sources.json"
+      - "scripts/validate-catalog.mjs"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Validate prices.json & sources.json
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            node scripts/validate-catalog.mjs --base origin/main
+          else
+            node scripts/validate-catalog.mjs
+          fi

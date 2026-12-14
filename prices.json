@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-08-05",
+  "updated": "2026-12-14",
   "services": [
     {
       "name": "Netflix",
@@ -23,7 +23,8 @@
           "price": "22.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "netflix.com"
     },
     {
       "name": "Amazon Prime Video",
@@ -36,7 +37,8 @@
           "price": "8.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "primevideo.com"
     },
     {
       "name": "Amazon Prime",
@@ -64,7 +66,8 @@
           "price": "69.00",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "amazon.com"
     },
     {
       "name": "Disney+",
@@ -102,7 +105,8 @@
           "price": "16.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "disneyplus.com"
     },
     {
       "name": "Hulu",
@@ -130,7 +134,8 @@
           "price": "95.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "hulu.com"
     },
     {
       "name": "Max",
@@ -168,7 +173,8 @@
           "price": "209.99",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "max.com"
     },
     {
       "name": "Paramount+",
@@ -196,7 +202,8 @@
           "price": "119.99",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "paramountplus.com"
     },
     {
       "name": "Apple TV+",
@@ -214,7 +221,8 @@
           "price": "99.00",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "tv.apple.com"
     },
     {
       "name": "Peacock",
@@ -247,7 +255,8 @@
           "price": "139.99",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "peacocktv.com"
     },
     {
       "name": "Crunchyroll",
@@ -290,7 +299,8 @@
           "price": "149.99",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "crunchyroll.com"
     },
     {
       "name": "DAZN",
@@ -308,7 +318,8 @@
           "price": "149.99",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "dazn.com"
     },
     {
       "name": "Rakuten Viki",
@@ -331,7 +342,8 @@
           "price": "9.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "viki.com"
     },
     {
       "name": "Tencent Video",
@@ -349,7 +361,8 @@
           "price": "8.30",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "wetv.vip"
     },
     {
       "name": "iQIYI",
@@ -372,7 +385,8 @@
           "price": "4.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "iq.com"
     },
     {
       "name": "YouTube Premium",
@@ -395,7 +409,8 @@
           "price": "7.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "youtube.com"
     },
     {
       "name": "Spotify",
@@ -428,7 +443,8 @@
           "price": "5.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "spotify.com"
     },
     {
       "name": "Apple Music",
@@ -456,7 +472,8 @@
           "price": "16.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "music.apple.com"
     },
     {
       "name": "Amazon Music",
@@ -489,7 +506,8 @@
           "price": "4.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "music.amazon.com"
     },
     {
       "name": "YouTube Music",
@@ -517,7 +535,8 @@
           "price": "7.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "music.youtube.com"
     },
     {
       "name": "Tidal",
@@ -555,7 +574,8 @@
           "price": "4.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "tidal.com"
     },
     {
       "name": "Deezer",
@@ -588,7 +608,8 @@
           "price": "14.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "deezer.com"
     },
     {
       "name": "Audible",
@@ -616,7 +637,8 @@
           "price": "149.50",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "audible.com"
     },
     {
       "name": "Xbox Game Pass",
@@ -649,7 +671,8 @@
           "price": "11.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "xbox.com"
     },
     {
       "name": "PlayStation Plus",
@@ -687,7 +710,8 @@
           "price": "159.99",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "playstation.com"
     },
     {
       "name": "Nintendo Switch Online",
@@ -720,7 +744,8 @@
           "price": "79.99",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "nintendo.com"
     },
     {
       "name": "EA Play",
@@ -748,7 +773,8 @@
           "price": "119.99",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "ea.com"
     },
     {
       "name": "Microsoft 365",
@@ -786,7 +812,8 @@
           "price": "12.50",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "microsoft.com"
     },
     {
       "name": "Adobe Creative Cloud",
@@ -814,7 +841,8 @@
           "price": "19.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "adobe.com"
     },
     {
       "name": "Canva Pro",
@@ -842,7 +870,8 @@
           "price": "29.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "canva.com"
     },
     {
       "name": "Notion",
@@ -870,7 +899,8 @@
           "price": "18.00",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "notion.so"
     },
     {
       "name": "Figma",
@@ -903,7 +933,8 @@
           "price": "75.00",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "figma.com"
     },
     {
       "name": "Grammarly",
@@ -923,15 +954,16 @@
         },
         {
           "name": "Premium Annual",
-          "price": "12.00",
-          "period": "monthly"
+          "price": "144.00",
+          "period": "yearly"
         },
         {
           "name": "Business",
           "price": "15.00",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "grammarly.com"
     },
     {
       "name": "ChatGPT Plus",
@@ -959,7 +991,8 @@
           "price": "25.00",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "chatgpt.com"
     },
     {
       "name": "LinkedIn Premium",
@@ -987,7 +1020,8 @@
           "price": "170.00",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "linkedin.com"
     },
     {
       "name": "WordPress.com",
@@ -1020,7 +1054,8 @@
           "price": "45.00",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "wordpress.com"
     },
     {
       "name": "Webflow",
@@ -1048,7 +1083,8 @@
           "price": "39.00",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "webflow.com"
     },
     {
       "name": "Framer",
@@ -1076,7 +1112,8 @@
           "price": "30.00",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "framer.com"
     },
     {
       "name": "Dropbox",
@@ -1114,7 +1151,8 @@
           "price": "19.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "dropbox.com"
     },
     {
       "name": "Google One",
@@ -1157,7 +1195,8 @@
           "price": "19.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "one.google.com"
     },
     {
       "name": "iCloud+",
@@ -1195,7 +1234,8 @@
           "price": "64.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "icloud.com"
     },
     {
       "name": "Peloton",
@@ -1218,7 +1258,8 @@
           "price": "44.00",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "onepeloton.com"
     },
     {
       "name": "Strava",
@@ -1241,7 +1282,8 @@
           "price": "79.99",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "strava.com"
     },
     {
       "name": "NordVPN",
@@ -1279,7 +1321,8 @@
           "price": "5.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "nordvpn.com"
     },
     {
       "name": "ExpressVPN",
@@ -1302,7 +1345,8 @@
           "price": "8.32",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "expressvpn.com"
     },
     {
       "name": "HelloFresh",
@@ -1330,7 +1374,8 @@
           "price": "135.84",
           "period": "weekly"
         }
-      ]
+      ],
+      "domain": "hellofresh.com"
     },
     {
       "name": "Blue Apron",
@@ -1358,7 +1403,8 @@
           "price": "95.76",
           "period": "weekly"
         }
-      ]
+      ],
+      "domain": "blueapron.com"
     },
     {
       "name": "The New York Times",
@@ -1391,7 +1437,8 @@
           "price": "5.00",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "nytimes.com"
     },
     {
       "name": "The Wall Street Journal",
@@ -1414,7 +1461,8 @@
           "price": "56.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "wsj.com"
     },
     {
       "name": "Kindle Unlimited",
@@ -1427,7 +1475,8 @@
           "price": "11.99",
           "period": "monthly"
         }
-      ]
+      ],
+      "domain": "amazon.com"
     },
     {
       "name": "Costco Membership",
@@ -1445,7 +1494,8 @@
           "price": "130.00",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "costco.com"
     },
     {
       "name": "Walmart+",
@@ -1463,7 +1513,8 @@
           "price": "98.00",
           "period": "yearly"
         }
-      ]
+      ],
+      "domain": "walmart.com"
     }
   ]
 }
